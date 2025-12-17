@@ -1,0 +1,1 @@
+Welcome to the laravel-apexcharts wiki!
