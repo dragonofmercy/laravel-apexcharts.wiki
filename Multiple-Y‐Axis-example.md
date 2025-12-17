@@ -1,5 +1,3 @@
-# Multiple Y‐Axis example
-
 <img width="585" height="262" alt="image" src="https://github.com/user-attachments/assets/c29fa8df-210b-4c28-8dad-a5acaa334e09" />
 
 ```php
